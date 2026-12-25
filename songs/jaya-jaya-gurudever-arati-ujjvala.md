@@ -2,6 +2,7 @@
 page: 8
 first_line: jaya jaya gurudever
 author: Śrīpād B. A. Paramahaṁsa Mahārāj
+lastmod: 2024-03-01
 ---
 
 # Śrī Guru Ārati

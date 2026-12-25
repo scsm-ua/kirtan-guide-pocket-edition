@@ -2,6 +2,7 @@
 page: 15
 first_line: kali-kukkura-kadana yadi chāo he
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Maṅgal Ārati

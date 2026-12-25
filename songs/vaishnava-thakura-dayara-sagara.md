@@ -2,6 +2,7 @@
 page: 58
 first_line: (ohe) vaiṣṇava ṭhākura
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Śrī Vaiṣṇava-mahimā-gīti

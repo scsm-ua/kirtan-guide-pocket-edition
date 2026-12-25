@@ -2,6 +2,7 @@
 page: 96
 first_line: bhajahu̐ re mana
 author: Śrīla Govinda Dās Kavirāj
+lastmod: 2024-03-01
 ---
 
 # Bhajahu̐ Re Mana

@@ -2,6 +2,7 @@
 page: 94
 first_line: mānasa, deha, geha
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Mānasa Deha Geha

@@ -2,6 +2,7 @@
 page: 25
 first_line: jayare jayare jaya gaura-sarasvatī
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2024-03-01
 ---
 
 # Śrī Sāraswat Ārati

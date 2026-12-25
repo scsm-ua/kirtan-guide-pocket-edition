@@ -2,6 +2,7 @@
 page: 19
 first_line: bhaja bhakata-vatsala
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Śrī Bhoga Ārati Gīti

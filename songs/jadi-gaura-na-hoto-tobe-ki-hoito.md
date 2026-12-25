@@ -2,6 +2,7 @@
 page: 84
 first_line: yadi, gaura nā ha’ta
 author: Śrīla Vāsudev Ghoṣ
+lastmod: 2024-03-01
 ---
 
 # Yadi Gaura nā ho’to

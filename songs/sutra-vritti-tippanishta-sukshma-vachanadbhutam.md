@@ -2,6 +2,7 @@
 page: 138
 first_line: sūtra-vṛtti-ṭippanīṣṭa-sūkṣma-vāchanādbhutaṁ
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2025-03-14
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

@@ -2,6 +2,7 @@
 page: 97
 first_line: (jaya) rādhā-mādhava
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Jaya Rādhā-Mādhava

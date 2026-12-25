@@ -2,6 +2,7 @@
 page: 73
 first_line: emana durmati
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Dainyātmikā

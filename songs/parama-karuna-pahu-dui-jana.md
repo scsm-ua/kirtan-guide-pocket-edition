@@ -2,6 +2,7 @@
 page: 68
 first_line: parama karuṇa
 author: Śrīla Lochan Dās Ṭhākur
+lastmod: 2026-09-22
 ---
 
 # Śrī Śrī Gaura-Nityānander Dayā

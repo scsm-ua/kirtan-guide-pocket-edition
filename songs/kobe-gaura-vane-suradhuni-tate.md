@@ -2,6 +2,7 @@
 page: 117
 first_line: kabe gaura-vane
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Siddhi-Lālasā

@@ -2,6 +2,7 @@
 page: 65
 first_line: nitāi-pada-kamala
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Manaḥ-Śikṣā

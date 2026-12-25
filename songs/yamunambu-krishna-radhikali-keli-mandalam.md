@@ -3,6 +3,7 @@ page: 146
 first_line: yāmunāmbu-kṛṣṇa-rādhikāli-keli-maṇḍalam
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
 translation: 'no'
+lastmod: 2025-03-14
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

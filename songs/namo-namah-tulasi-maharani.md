@@ -2,6 +2,7 @@
 page: 36
 first_line: namo namaḥ tulasī mahārāṇī
 author: Śrīla Chandraśekhar Āchārya
+lastmod: 2024-04-18
 ---
 
 # Śrī Tulasī-parikramā-gīti

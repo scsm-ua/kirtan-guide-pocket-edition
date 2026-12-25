@@ -2,6 +2,7 @@
 page: 23
 first_line: (kibā) jaya jaya gorāchā̐der
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Śrī Gaura Ārati

@@ -2,6 +2,7 @@
 page: 91
 first_line: gopīnāth, āmāra upāya nāi
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Nivedana

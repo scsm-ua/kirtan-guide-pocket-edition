@@ -2,6 +2,7 @@
 page: 70
 first_line: ‘dayāl nitāi chaitanya’ ba’le
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Dayāl Nitāi Chaitanya

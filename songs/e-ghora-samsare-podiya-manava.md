@@ -2,6 +2,7 @@
 page: 121
 first_line: e ghora-saṁsāre
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # E ghora saṁsāre
