@@ -2,6 +2,7 @@
 page: 67
 first_line: akrodha paramānanda
 author: Śrīla Lochan Dās Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Akrodha paramānanda

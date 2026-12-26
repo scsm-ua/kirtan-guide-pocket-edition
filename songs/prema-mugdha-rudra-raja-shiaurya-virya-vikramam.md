@@ -2,6 +2,7 @@
 page: 141
 first_line: prema-mugdha-rudra-rāja-śaurya-vīrya-vikramaṁ
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2025-03-14
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

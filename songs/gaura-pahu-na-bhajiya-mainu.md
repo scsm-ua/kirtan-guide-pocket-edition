@@ -2,6 +2,7 @@
 page: 83
 first_line: gaurā pahu̐ nā
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Gaurā Pahu̐

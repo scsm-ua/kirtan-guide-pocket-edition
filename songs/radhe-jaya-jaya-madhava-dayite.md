@@ -2,6 +2,7 @@
 page: 163
 first_line: rādhe jaya jaya mādhava-dayite
 author: Śrīla Rūpa Goswāmī Prabhu
+lastmod: 2024-03-01
 ---
 
 # After parikramā

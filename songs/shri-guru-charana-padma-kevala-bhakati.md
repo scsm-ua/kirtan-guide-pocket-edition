@@ -2,6 +2,7 @@
 page: 54
 first_line: śrī guru charaṇa-padma
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Śrī Guru-vaiṣṇava Māhātmya-gīti

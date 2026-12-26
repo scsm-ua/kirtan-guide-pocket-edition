@@ -2,6 +2,7 @@
 page: 161
 first_line: śuddha-bhakata-charaṇa-reṇu
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Śuddha-bhakata

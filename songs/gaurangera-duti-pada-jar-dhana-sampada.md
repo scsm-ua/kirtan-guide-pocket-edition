@@ -2,6 +2,7 @@
 page: 72
 first_line: gaurāṅgera duṭi pada
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Sāvaraṇa-Śrī-Gaura-mahimā

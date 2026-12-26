@@ -2,6 +2,7 @@
 page: 154
 first_line: pralaya-payodhi-jale
 author: Śrīla Jayadev Goswāmī
+lastmod: 2024-03-01
 ---
 
 # Śrī Daśāvatār Stotram

@@ -2,6 +2,7 @@
 page: 51
 first_line: vibhāvarī śeṣa
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Vibhāvarī Śeṣa

@@ -2,6 +2,7 @@
 page: 102
 first_line: jaya rādhe, jaya kṛṣṇa
 author: Śrīla Kṛṣṇadās Kavirāj Goswāmī
+lastmod: 2024-03-01
 ---
 
 # Śrī Vraja-dhāma-mahimāmṛta

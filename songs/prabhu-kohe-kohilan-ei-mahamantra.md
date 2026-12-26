@@ -2,6 +2,7 @@
 page: 128
 first_line: prabhu kahe—kahilāṅ ei mahāmantra
 author: Śrīla Vṛndāvan Dās Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Hare Kṛṣṇa mahāmantra

@@ -2,6 +2,7 @@
 page: 75
 first_line: gāya gorā madhur svare
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Śrī Nāma

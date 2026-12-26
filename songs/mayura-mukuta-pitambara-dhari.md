@@ -2,6 +2,7 @@
 page: 98
 first_line: mayūra-mukuṭa-pītāmbara-dhārī
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Mayūra mukuṭa

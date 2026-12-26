@@ -2,6 +2,7 @@
 page: 38
 no-author: 1
 first_line: vande ’haṁ śrī-guroḥ śrī-yuta-pada-kamalaṁ
+lastmod: 2024-02-28
 ---
 
 # Vandanā

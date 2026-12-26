@@ -2,6 +2,7 @@
 page: 143
 first_line: prema-mugdha-nṛtya-kīrtanākulāriṭāntikaṁ
 author: Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj
+lastmod: 2025-03-14
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

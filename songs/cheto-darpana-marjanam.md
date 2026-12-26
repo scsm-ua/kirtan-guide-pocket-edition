@@ -2,6 +2,7 @@
 page: 128
 first_line: cheto-darpaṇa-mārjanaṁ
 author: Śrī Chaitanya Mahāprabhu
+lastmod: 2026-11-01
 ---
 
 # Śrī Śikṣāṣṭakam

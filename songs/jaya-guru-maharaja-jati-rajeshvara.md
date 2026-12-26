@@ -2,6 +2,7 @@
 page: 11
 first_line: jaya ‘guru-mahārāja’
 author: Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj
+lastmod: 2024-03-01
 ---
 
 # Śrī Guru Ārati Stuti

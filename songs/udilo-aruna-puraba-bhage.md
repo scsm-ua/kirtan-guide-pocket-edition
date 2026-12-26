@@ -2,6 +2,7 @@
 page: 30
 first_line: udila aruṇa pūrava-bhāge
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Aruṇodoya-kīrtan

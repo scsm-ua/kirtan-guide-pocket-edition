@@ -2,6 +2,7 @@
 page: 107
 first_line: hari hari! viphale janama goṅāinu
 author: Śrīla Narottam Dās Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Iṣṭa-deve Vijñapti

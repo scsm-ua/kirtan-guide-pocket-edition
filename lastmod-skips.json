@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "commits": {
+    "21c87c79f3e06c3b39ac5a82b64000f712827afd": {
+      "date": "2026-11-01",
+      "subject": "Refactor schema (#14)",
+      "files": [
+        "songs/jaya-jaya-gaurachander-arotiko-shobha.md",
+        "songs/radha-madhava-kunja-bihari.md"
+      ]
+    }
+  }
+}

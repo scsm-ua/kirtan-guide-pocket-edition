@@ -2,6 +2,7 @@
 page: 111
 first_line: ātma-nivedana
 author: Śrīla Bhakti Vinod Ṭhākur
+lastmod: 2024-03-01
 ---
 
 # Ātma-nivedana
